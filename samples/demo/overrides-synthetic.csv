@@ -1,0 +1,7 @@
+student_id,action,topic_id,value
+demo-0001,forced,T05,
+demo-0003,forced,t18,
+demo-0002,banned,T09,
+demo-0004,banned,t22,
+demo-0007,cost,T12,5
+demo-0008,cost,t26,0

@@ -1,0 +1,16 @@
+.git
+.venv
+**/__pycache__
+**/*.pyc
+.pytest_cache
+.ruff_cache
+.python-version
+tests/
+*.md
+!README.md
+!THIRD_PARTY_LICENSES.md
+dist/
+data/
+output/
+.~lock.*#
+.streamlit/secrets.toml

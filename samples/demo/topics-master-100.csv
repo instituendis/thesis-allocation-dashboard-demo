@@ -1,0 +1,28 @@
+topic_id,survey_code,title,coach_id,coach_name,profile,department_id,topic_max,coach_max,department_min,department_max
+t01,T01,Sandpits of Emberwick: Glassblowers Bargain,c01,Prof. Ottoline Brassbuckle,Studio track,dep01_glassblowing_hall,4,4,24,30
+t02,T02,Stained Windows as Public Storytelling in the Hollowvale Chapels,c02,Dr. Fennick Hollowmere,Studio track,dep01_glassblowing_hall,4,9,24,30
+t03,T03,Apprentice Furnaces: Learning Speed Without Burns,c02,Dr. Fennick Hollowmere,Studio track,dep01_glassblowing_hall,6,9,24,30
+t04,T04,Lantern Glass for Night Ferries Along the Brine Canal,c03,Prof. Marigold Quenchwhistle,Studio track,dep01_glassblowing_hall,4,4,24,30
+t05,T05,Why Mirror Makers Trust Only Their Grandmothers,c04,Dr. Ambrose Tinderleaf,Studio track,dep01_glassblowing_hall,4,4,24,30
+t06,T06,Kilns at Dawn: Eleven Workshops Squabble,c05,Prof. Selwyn Mossgrave,Studio track,dep01_glassblowing_hall,6,6,24,30
+t07,T07,Colour Dust Trade Routes Through the Amber Steppes,c06,Dr. Clementine Puddlewick,Studio track,dep01_glassblowing_hall,4,4,24,30
+t08,T08,Orchard Watch Rotas for Blossom Frost Nights,c07,Prof. Barnaby Starlingford,Studio track,dep02_orchard_mysteries,2,3,6,8
+t09,T09,Gnarled Apple Cider Cellars: Who Profits?,c07,Prof. Barnaby Starlingford,Studio track,dep02_orchard_mysteries,2,3,6,8
+t10,T10,Scarecrow Guild Pay Disputes in Low Meadows,c08,Dr. Isadora Thimbleton,Studio track,dep02_orchard_mysteries,2,2,6,8
+t11,T11,Honeybee Councils and Their Quarrels over Clover,c09,Prof. Corwin Saltbristle,Studio track,dep02_orchard_mysteries,2,2,6,8
+t12,T12,Wind Chimes Keep Hollowvale Awake,c10,Dr. Wilhelmina Fogsworth,Studio track,dep03_bellfounders,4,7,20,25
+t13,T13,Bronze Casting Lessons from a Cracked Church Bell,c10,Dr. Wilhelmina Fogsworth,Studio track,dep03_bellfounders,4,7,20,25
+t14,T14,Echo Surveys of the Thornwold Valley,c11,Prof. Percival Inkwhistle,Studio track,dep03_bellfounders,4,4,20,25
+t15,T15,Rope Pullers Work Nights Until Spring Thaw,c12,Dr. Rosalind Gearwhistle,Studio track,dep03_bellfounders,6,9,20,25
+t16,T16,Black Ribbons on Thornwold Belfries,c12,Dr. Rosalind Gearwhistle,Studio track,dep03_bellfounders,4,9,20,25
+t17,T17,Bell Town Chatter Mapped by Kitchen Maids,c13,Prof. Thaddeus Crumblecake,Studio track,dep03_bellfounders,4,4,20,25
+t18,T18,Hatchling Dragon Feeding on a Shoestring,c14,Dr. Odessa Lanternby,Studio track,dep04_dragon_keeping,6,6,10,13
+t19,T19,Dragon Scale Buffers Go on Strike,c15,Prof. Jasper Nettlecombe,Studio track,dep04_dragon_keeping,4,4,10,13
+t20,T20,Fire Policy Quotes for Winged Livestock,c16,Dr. Philippa Cloudberry,Studio track,dep04_dragon_keeping,4,4,10,13
+t21,T21,Maps That Redraw Themselves Overnight in the Thorn Maze,c17,Prof. Horatio Wobblestone,Studio track,dep05_hedge_cartography,5,5,22,28
+t22,T22,Arrows Chalked on Hedge Corridor Walls,c18,Dr. Esmeralda Quillfeather,Studio track,dep05_hedge_cartography,4,7,22,28
+t23,T23,Clockwork Clippers Keep Labyrinth Walls Square,c18,Dr. Esmeralda Quillfeather,Studio track,dep05_hedge_cartography,4,7,22,28
+t24,T24,Surveying Moving Hedges: Measurement When the Ground Shifts,c19,Prof. Leopold Brambletuft,Studio track,dep05_hedge_cartography,4,4,22,28
+t25,T25,Gatekeepers Where Nine Hedgerows Meet,c20,Dr. Ophelia Kettlesworth,Studio track,dep05_hedge_cartography,4,7,22,28
+t26,T26,Mapping Grief in the Gardens of the Quiet Queen,c20,Dr. Ophelia Kettlesworth,Studio track,dep05_hedge_cartography,4,7,22,28
+t27,T27,Shrub Sculptors: Who Signs a Topiary Swan?,c21,Prof. Mortimer Dewdrop,Studio track,dep05_hedge_cartography,5,5,22,28

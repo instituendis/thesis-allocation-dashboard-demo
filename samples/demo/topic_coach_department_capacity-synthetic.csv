@@ -1,0 +1,29 @@
+topic_key,topic_tag,survey_code,summary,title,coach_id,coach_name,coach_tag,department_id,topic_min,topic_target,topic_max,coach_min,coach_target,coach_max,department_min,department_target,department_max
+t01,t01_topic,T01,Topic 1,Sandpits of Emberwick: Glassblowers Bargain,c01,Prof. Ottoline Brassbuckle,c01_brassbuckle,dep01_glassblowing_hall,1,10,13,1,9,13,73,-,92
+t01,t01_topic,T01,Topic 1,Sandpits of Emberwick: Glassblowers Bargain,c02,Dr. Fennick Hollowmere,c02_hollowmere,dep01_glassblowing_hall,1,10,13,1,20,29,73,-,92
+t02,t02_topic,T02,Topic 2,Stained Windows as Public Storytelling in the Hollowvale Chapels,c02,Dr. Fennick Hollowmere,c02_hollowmere,dep01_glassblowing_hall,1,10,13,1,20,29,73,-,92
+t03,t03_topic,T03,Topic 3,Apprentice Furnaces: Learning Speed Without Burns,c02,Dr. Fennick Hollowmere,c02_hollowmere,dep01_glassblowing_hall,1,13,17,1,20,29,73,-,92
+t04,t04_topic,T04,Topic 4,Lantern Glass for Night Ferries Along the Brine Canal,c03,Prof. Marigold Quenchwhistle,c03_quenchwhistle,dep01_glassblowing_hall,1,8,11,1,8,11,73,-,92
+t05,t05_topic,T05,Topic 5,Why Mirror Makers Trust Only Their Grandmothers,c04,Dr. Ambrose Tinderleaf,c04_tinderleaf,dep01_glassblowing_hall,1,10,13,1,9,13,73,-,92
+t06,t06_topic,T06,Topic 6,Kilns at Dawn: Eleven Workshops Squabble,c05,Prof. Selwyn Mossgrave,c05_mossgrave,dep01_glassblowing_hall,1,13,17,1,-,-,73,-,92
+t07,t07_topic,T07,Topic 7,Colour Dust Trade Routes Through the Amber Steppes,c06,Dr. Clementine Puddlewick,c06_puddlewick,dep01_glassblowing_hall,1,10,13,1,9,13,73,-,92
+t08,t08_topic,T08,Topic 8,Orchard Watch Rotas for Blossom Frost Nights,c07,Prof. Barnaby Starlingford,c07_starlingford,dep02_orchard_mysteries,1,4,6,1,8,11,17,-,22
+t09,t09_topic,T09,Topic 9,Gnarled Apple Cider Cellars: Who Profits?,c07,Prof. Barnaby Starlingford,c07_starlingford,dep02_orchard_mysteries,1,4,6,1,8,11,17,-,22
+t10,t10_topic,T10,Topic 10,Scarecrow Guild Pay Disputes in Low Meadows,c08,Dr. Isadora Thimbleton,c08_thimbleton,dep02_orchard_mysteries,1,4,6,1,4,6,17,-,22
+t11,t11_topic,T11,Topic 11,Honeybee Councils and Their Quarrels over Clover,c09,Prof. Corwin Saltbristle,c09_saltbristle,dep02_orchard_mysteries,1,-,-,1,4,5,17,-,22
+t12,t12_topic,T12,Topic 12,Wind Chimes Keep Hollowvale Awake,c10,Dr. Wilhelmina Fogsworth,c10_fogsworth,dep03_bellfounders,1,8,11,1,15,22,58,-,74
+t13,t13_topic,T13,Topic 13,Bronze Casting Lessons from a Cracked Church Bell,c10,Dr. Wilhelmina Fogsworth,c10_fogsworth,dep03_bellfounders,1,10,13,1,15,22,58,-,74
+t14,t14_topic,T14,Topic 14,Echo Surveys of the Thornwold Valley,c11,Prof. Percival Inkwhistle,c11_inkwhistle,dep03_bellfounders,1,10,13,1,9,13,58,-,74
+t15,t15_topic,T15,Topic 15,Rope Pullers Work Nights Until Spring Thaw,c12,Dr. Rosalind Gearwhistle,c12_gearwhistle,dep03_bellfounders,1,13,17,1,18,25,58,-,74
+t16,t16_topic,T16,Topic 16,Black Ribbons on Thornwold Belfries,c12,Dr. Rosalind Gearwhistle,c12_gearwhistle,dep03_bellfounders,1,8,11,1,18,25,58,-,74
+t17,t17_topic,T17,Topic 17,Bell Town Chatter Mapped by Kitchen Maids,c13,Prof. Thaddeus Crumblecake,c13_crumblecake,dep03_bellfounders,1,10,13,1,9,13,58,-,74
+t18,t18_topic,T18,Topic 18,Hatchling Dragon Feeding on a Shoestring,c14,Dr. Odessa Lanternby,c14_lanternby,dep04_dragon_keeping,1,13,17,1,12,17,31,-,39
+t19,t19_topic,T19,Topic 19,Dragon Scale Buffers Go on Strike,c15,Prof. Jasper Nettlecombe,c15_nettlecombe,dep04_dragon_keeping,1,10,13,1,9,13,31,-,39
+t20,t20_topic,T20,Topic 20,Fire Policy Quotes for Winged Livestock,c16,Dr. Philippa Cloudberry,c16_cloudberry,dep04_dragon_keeping,1,8,11,1,8,11,31,-,39
+t21,t21_topic,T21,Topic 21,Maps That Redraw Themselves Overnight in the Thorn Maze,c17,Prof. Horatio Wobblestone,c17_wobblestone,dep05_hedge_cartography,1,13,17,1,-,-,73,-,92
+t22,t22_topic,T22,Topic 22,Arrows Chalked on Hedge Corridor Walls,c18,Dr. Esmeralda Quillfeather,c18_quillfeather,dep05_hedge_cartography,1,-,-,1,16,23,73,-,92
+t23,t23_topic,T23,Topic 23,Clockwork Clippers Keep Labyrinth Walls Square,c18,Dr. Esmeralda Quillfeather,c18_quillfeather,dep05_hedge_cartography,1,10,13,1,16,23,73,-,92
+t24,t24_topic,T24,Topic 24,Surveying Moving Hedges: Measurement When the Ground Shifts,c19,Prof. Leopold Brambletuft,c19_brambletuft,dep05_hedge_cartography,1,8,11,1,8,11,73,-,92
+t25,t25_topic,T25,Topic 25,Gatekeepers Where Nine Hedgerows Meet,c20,Dr. Ophelia Kettlesworth,c20_kettlesworth,dep05_hedge_cartography,1,10,13,1,16,23,73,-,92
+t26,t26_topic,T26,Topic 26,Mapping Grief in the Gardens of the Quiet Queen,c20,Dr. Ophelia Kettlesworth,c20_kettlesworth,dep05_hedge_cartography,1,10,13,1,16,23,73,-,92
+t27,t27_topic,T27,Topic 27,Shrub Sculptors: Who Signs a Topiary Swan?,c21,Prof. Mortimer Dewdrop,c21_dewdrop,dep05_hedge_cartography,1,13,17,1,12,17,73,-,92
